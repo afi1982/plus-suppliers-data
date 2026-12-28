@@ -1,36 +1,36 @@
 {
- "started": "2026-12-28T01:42:25Z",
+ "started": "2026-12-28T06:57:20Z",
  "searches": 198,
  "searches_ok": 198,
  "errors": [],
  "raw": 7046,
- "kept": 772,
- "suppliers": 221,
+ "kept": 773,
+ "suppliers": 229,
  "per_type": {
   "dresses": 60,
   "tops": 60,
-  "jeans": 53,
+  "jeans": 54,
   "pants": 60,
   "skirts": 35,
   "hoodies": 60,
-  "knit": 29,
+  "knit": 30,
   "jackets": 60,
   "leggings": 60,
   "sport": 60,
   "sets": 60,
   "lingerie": 60,
   "swim": 60,
-  "pajamas": 55
+  "pajamas": 54
  },
  "drops": {
-  "not_clothing": 452,
-  "men_kids": 702,
-  "not_plus": 1082,
-  "other_type": 425,
-  "unverified": 134,
-  "small_sizes_page": 391,
-  "size_unverified": 486
+  "not_clothing": 443,
+  "men_kids": 722,
+  "not_plus": 1106,
+  "other_type": 438,
+  "unverified": 135,
+  "small_sizes_page": 400,
+  "size_unverified": 478
  },
- "finished": "2026-12-28T01:44:29Z",
+ "finished": "2026-12-28T06:59:30Z",
  "other_kept": 22
 }
